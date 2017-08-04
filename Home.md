@@ -19,3 +19,54 @@ Welcome to the natsna_v2 wiki!
 7. 접속한 user끼리 채팅을 할 수 있는 채팅을 만들어달라
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+API 인터페이스 명세
+
+
+* 회원조회 *
+/user/search/{$userNum}  [GET]
+
+$userNum : int, user의 id number 
+
+return data type: json
+
+json_ keyset
+
+userName:  유저이름
+userEmail: 유저 이메일
+userAdd: 유저 주소
+
+
+
+* 회원가입 *
+/user/join/     [POST]
+
+input data type: json 
+
+json_ keyset
+
+userName:  유저이름
+userEmail: 유저 이메일
+userAdd: 유저 주소
+
+
+
+
+
